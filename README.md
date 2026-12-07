@@ -88,7 +88,7 @@ Results are saved to `output/`. The interactive map is `output/visualization.htm
 
 Anthropic’s Claude was used to audit the code for errors and suggest corrections.
 
-AI assistance was also used in preparing the README.
+An earlier draft of this README was written with Claude; the current text was written by me.
 
 ## License
 
