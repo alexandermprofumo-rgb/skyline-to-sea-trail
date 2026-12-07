@@ -1,0 +1,10 @@
+# Large or third-party inputs, fetched by scripts/ (see DATA.md)
+data/*
+!data/derived/
+# Generated outputs
+output/
+# Local tooling and caches
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
