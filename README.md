@@ -4,7 +4,7 @@ I developed a route optimization model to investigate how the Skyline-to-the-Sea
 
 **Interactive map:** [View the route comparison](https://alexandermprofumo-rgb.github.io/research-demos/skyline/)
 
-*(Screenshot: map of the optimized route in blue and the existing trail in orange, `docs/screenshot.png`)*
+![Map of the optimized route in blue and the existing trail in orange](docs/screenshot.png)
 
 ## Results
 
