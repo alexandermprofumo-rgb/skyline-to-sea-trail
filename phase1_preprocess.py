@@ -128,7 +128,7 @@ def load_and_clip_dem() -> tuple[np.ndarray, dict]:
     _log(f"Clipped (geo)  : {clipped.shape[0]} rows × {clipped.shape[1]} cols", 1)
     _log(f"Elev in AOI    : {np.nanmin(clipped):.1f} – {np.nanmax(clipped):.1f} m", 1)
 
-    # Compute UTM transform that preserves ~10 m pixel size
+    # Compute UTM transform that preserves the ~9.1 m pixel size
     dst_transform, dst_w, dst_h = calculate_default_transform(
         src_crs,
         UTM_CRS,
@@ -321,7 +321,7 @@ def build_kfactor_raster(profile: dict) -> np.ndarray:
 def build_rfactor_raster(profile: dict) -> np.ndarray:
     """
     Clip the CONUS PRISM 30-year annual precipitation raster to the study area,
-    bilinearly upsample from about 928 m to the 10 m UTM grid, then convert
+    bilinearly upsample from about 928 m to the 9.1 m UTM grid, then convert
 
         R = PRISM_R_COEFF · P ^ PRISM_R_EXP   (Brown & Foster 1987)
         with P in mm/yr and R in MJ·mm / ha·h·yr
@@ -350,7 +350,7 @@ def build_rfactor_raster(profile: dict) -> np.ndarray:
         1,
     )
 
-    # Bilinear upsample to 10 m UTM grid
+    # Bilinear upsample to 9.1 m UTM grid
     # (PRISM is ~928 m; each PRISM cell becomes ~93×93 DEM cells)
     ppt_utm = np.full((profile["height"], profile["width"]), np.nan, dtype=np.float32)
     reproject(

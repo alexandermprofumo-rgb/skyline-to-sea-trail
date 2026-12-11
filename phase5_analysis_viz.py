@@ -767,7 +767,7 @@ def build_html(comp_stats, opt_geojson, gpx_geojson, sensitivity_results, profil
     <tr><td>Elevation loss</td><td class="n">{opt["elev_loss_m"]:.0f} m</td><td class="n">{ex["elev_loss_m"]:.0f} m</td></tr>
     <tr><td>Maintenance M[&gamma;]</td><td class="n">{_fmt(M_o, 0)}</td><td class="n">{_fmt(M_e, 0)}</td></tr>
   </table>
-  <p class="muted">Both routes are measured on the same 10 m USGS elevation model.
+  <p class="muted">Both routes are measured on the same USGS elevation model.
     M[&gamma;] is the RUSLE-weighted integral below, in model units.</p>
 
   <h2>Map legend</h2>
@@ -793,7 +793,7 @@ P = land-use penalty &times; habitat proximity</div>
     <li>A model result, not a field-checked trail design.</li>
     <li>The route is {len_ratio:.1f}&times; longer, and {exceed:.1f}% of its path segments still exceed the
       {PARAMS["grade_max"] * 100:.0f}% grade limit when re-measured along the smoothed path.</li>
-    <li>A 10 m elevation model cannot resolve tight switchbacks, so grades measured along them are unreliable.</li>
+    <li>A 9.1 m elevation model cannot resolve tight switchbacks, so grades measured along them are unreliable.</li>
     <li>The existing trail is OpenStreetMap's mapping, which follows a newer alignment near Big Basin
       headquarters than older GPS tracks.</li>
   </ul>

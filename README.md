@@ -18,13 +18,13 @@ The optimized route has a mean grade of 5.4%, compared with 10.3% for the existi
 | Elevation gain / loss | +1840 / −2757 m | +1493 / −2403 m |
 | Modeled maintenance M[γ] | 427,701 | 1,204,686 |
 
-Both routes are evaluated using the same 10 m USGS elevation model. M[γ] is expressed in model units and is intended for comparison between routes, rather than as an estimate of monetary maintenance costs.
+Both routes are evaluated using the same USGS elevation model. M[γ] is expressed in model units and is intended for comparison between routes, rather than as an estimate of monetary maintenance costs.
 
 Sensitivity runs (`output/sensitivity/`) vary one parameter at a time. Increasing the construction weight, length penalty or convergence penalty changes the route but preserves connectivity. Reducing the maximum edge grade from 15% to 10% eliminates all connected paths to Waddell Beach in the routing graph.
 
 ## Method
 
-The terrain is represented as a scalar field f(x, y) on a 10 m grid (UTM 10N).
+The terrain is represented as a scalar field f(x, y) on a 9.1 m grid (UTM 10N).
 
 1. **Preprocessing** (`phase1_preprocess.py`): clip and reproject the elevation model; construct the Revised Universal Soil Loss Equation (RUSLE) soil erodibility (K) and rainfall erosivity (R) rasters, land-ownership penalty and wetland mask.
 2. **Terrain calculus** (`phase2_calculus.py`): calculate the gradient ∇f, slope, Laplacian ∇²f, Hessian eigenvalues and D8 flow accumulation; derive a stream network.
@@ -42,7 +42,7 @@ The terrain is represented as a scalar field f(x, y) on a 10 m grid (UTM 10N).
 
 ## Limitations
 
-The optimized route has not been validated through field surveys. After path smoothing, 5.4% of route segments exceed the original 15% edge-grade constraint. The 10 m elevation model cannot resolve tight switchbacks, limiting the accuracy of grade estimates in these sections.
+The optimized route has not been validated through field surveys. After path smoothing, 5.4% of route segments exceed the original 15% edge-grade constraint. The 9.1 m elevation model cannot resolve tight switchbacks, limiting the accuracy of grade estimates in these sections.
 
 The existing trail is based on OpenStreetMap's alignment, which follows a newer route near Big Basin headquarters than older GPS tracks.
 

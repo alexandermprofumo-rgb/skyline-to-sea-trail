@@ -20,7 +20,7 @@ is kept in `data/derived/wetland_mask.tif`.
 
 ## Included derived data (`data/derived/`, 21 MB)
 
-These are Phase 1 outputs on the project's 10 m UTM 10N grid, stored with lossless
+These are Phase 1 outputs on the project's 9.1 m UTM 10N grid, stored with lossless
 DEFLATE compression. They let Phases 2–5 run without any downloads.
 
 | File | Derived from | Credit required |
